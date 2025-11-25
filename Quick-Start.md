@@ -1,5 +1,7 @@
 # 快速开始
 
+**Language**: 中文 (Chinese) | [English](Quick-Start-EN)
+
 本指南将帮助您在 5 分钟内快速上手 WodToolKit。
 
 ## 前提条件
@@ -207,7 +209,4 @@ else
 2. 查看 [[API 参考|API-Reference]]
 3. 提交 [GitHub Issue](https://github.com/thiswod/WodToolKit/issues)
 
----
-
-**Language**: 中文 (Chinese) | [English](Quick-Start-EN)
 

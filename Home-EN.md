@@ -1,5 +1,7 @@
 # WodToolKit Wiki
 
+**Language**: [中文 (Chinese)](Home) | English
+
 Welcome to the WodToolKit Wiki! This contains complete documentation and usage guides for WodToolKit.
 
 ## About WodToolKit
@@ -56,8 +58,6 @@ This project is licensed under the MIT License. See the [LICENSE](https://github
 - 💬 Discussion: [GitHub Discussions](https://github.com/thiswod/WodToolKit/discussions)
 
 ---
-
-**Language**: [中文 (Chinese)](Home) | English
 
 **Get Started**: [[Installation Guide|Installation-EN]] → [[Quick Start|Quick-Start-EN]]
 

@@ -1,5 +1,7 @@
 # WodToolKit Wiki
 
+**Language**: 中文 (Chinese) | [English](Home-EN)
+
 欢迎来到 WodToolKit Wiki！这里包含了 WodToolKit 的完整文档和使用指南。
 
 ## 关于 WodToolKit
@@ -56,8 +58,6 @@ WodToolKit 是一个轻量级 .NET 工具库，提供各类常用功能的封装
 - 💬 讨论交流: [GitHub Discussions](https://github.com/thiswod/WodToolKit/discussions)
 
 ---
-
-**Language**: 中文 (Chinese) | [English](Home-EN)
 
 **开始使用**: [[安装指南|Installation]] → [[快速开始|Quick-Start]]
 

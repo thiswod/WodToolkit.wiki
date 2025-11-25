@@ -1,5 +1,7 @@
 # Installation Guide
 
+**Language**: [中文 (Chinese)](Installation) | English
+
 This guide will help you install WodToolKit into your project.
 
 ## System Requirements
@@ -107,7 +109,4 @@ dotnet remove package WodToolKit
 
 After installation, please check the [[Quick Start|Quick-Start-EN]] guide to start using WodToolKit.
 
----
-
-**Language**: [中文 (Chinese)](Installation) | English
 

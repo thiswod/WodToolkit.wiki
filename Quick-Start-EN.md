@@ -1,5 +1,7 @@
 # Quick Start
 
+**Language**: [中文 (Chinese)](Quick-Start) | English
+
 This guide will help you get started with WodToolKit in 5 minutes.
 
 ## Prerequisites
@@ -207,7 +209,4 @@ If you encounter problems during use:
 2. Check [[API Reference|API-Reference-EN]]
 3. Submit [GitHub Issue](https://github.com/thiswod/WodToolKit/issues)
 
----
-
-**Language**: [中文 (Chinese)](Quick-Start) | English
 
