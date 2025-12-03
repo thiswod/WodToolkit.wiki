@@ -17,6 +17,7 @@ WodToolKit is a lightweight .NET utility library that provides encapsulation of 
 - 💾 **Memory Cache** - Memory-based temporary cache implementation with TTL settings and automatic cleanup
 - 🔐 **AES Encryption** - Secure AES encryption and decryption functionality, supporting multiple encryption modes and padding methods
 - 🧵 **Thread Pool Management** - Simple and efficient thread pool implementation, supporting task queues and task waiting
+- 🆔 **ID Card Validation** - Chinese ID card number validation, address extraction, and gender identification
 
 ## Quick Navigation
 
@@ -32,6 +33,7 @@ WodToolKit is a lightweight .NET utility library that provides encapsulation of 
 - [[Thread Pool Management|Thread-Pool-EN]] - Thread pool usage instructions
 - [[AES Encryption|AES-Encryption-EN]] - Encryption and decryption functionality
 - [[JavaScript Execution|JavaScript-Execution-EN]] - JavaScript code execution
+- [[ID Card Validation|IDCard-EN]] - ID card number validation and information extraction
 
 ### Reference Documentation
 - [[API Reference|API-Reference-EN]] - Complete API documentation
