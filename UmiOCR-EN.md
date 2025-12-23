@@ -6,9 +6,15 @@ WodToolKit integrates UmiOCR, providing convenient image text recognition functi
 
 ## Feature Overview
 
-The `UmiOCR` class provides the following features:
+The `WodToolKit.src.UmiOCR` namespace provides two core classes:
+
+- `OCR`: image text recognition (`/api/ocr`)
+- `Doc`: document/PDF recognition (`/api/doc`)
+
+Main capabilities:
 
 - Image text recognition
+- Document/PDF recognition and generation of searchable PDF, TXT, JSONL, etc.
 - Support for multiple recognition languages (Chinese, English, Chinese-English mixed, etc.)
 - Support for multiple output formats (text, json, jsonl)
 - Automatic angle detection
@@ -27,23 +33,25 @@ Before using UmiOCR functionality, you need to start the UmiOCR service. UmiOCR 
 
 ## Basic Usage
 
-### Creating a UmiOCR Instance
+### Creating Instances
 
 ```csharp
-using WodToolkit.src.UmiOCR;
+using WodToolKit.src.UmiOCR.Ocr;
+using WodToolKit.src.UmiOCR.Doc;
 
-// Use default address (http://127.0.0.1:1224)
-var umiOcr = new UmiOCR();
+// Image OCR (/api/ocr)
+var ocr = new OCR();                    // Default http://127.0.0.1:1224
+var customOcr = new OCR("http://192.168.1.100:1224");
 
-// Use custom address
-var customOcr = new UmiOCR("http://192.168.1.100:1224");
+// Document OCR (/api/doc)
+var doc = new Doc();                    // Default http://127.0.0.1:1224
 ```
 
-### Basic OCR Recognition
+### Basic Image OCR
 
 ```csharp
 // Simplest usage
-string result = umiOcr.Ocr("image.jpg");
+string result = ocr.Ocr("image.jpg");
 Console.WriteLine(result);
 ```
 
